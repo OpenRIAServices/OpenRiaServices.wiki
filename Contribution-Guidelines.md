@@ -3,12 +3,11 @@
 
 ## General feedback or discussions
 
-Use the the open ria services forum at  openriaservices.net [http://openriaservices.net/MonoX/Pages/SocialNetworking/Discussion.aspx](http://openriaservices.net/MonoX/Pages/SocialNetworking/Discussion.aspx)
+Open up an issue with prefix "[Discussion]" in title
 
 ## I've found a bug or have a feature request
 
-Feel free to post an issue here on codeplex. 
-If you are uncertain if something really is a bug or not then you can try to ask at the open ria services forum at  openriaservices.net [http://openriaservices.net/MonoX/Pages/SocialNetworking/Discussion.aspx](http://openriaservices.net/MonoX/Pages/SocialNetworking/Discussion.aspx)
+Feel free to post an issue here on github. 
 
 ## Reporting an issue.
 
@@ -18,6 +17,8 @@ Please have a look at the good bug filing template for asp.net  found at [https:
 ## First steps in contributing code or other content
 
 If you are interested in contributed to the project you will most likely need to sign a CLA  (Contrbutor License Agreement). In order to to so you contact contributions@outercurve,org and let them know you want to sign the CLA agreement for Open RIA Services. They will send you details and ask which version of the CLA you need to sign (if you will do the contribution at work or indiviually).
+
+**Note:** outercurve seems to no longer be availible a new solution for CLA is beeing investigated.
 
 Download the code, compile and have a look around.
 
