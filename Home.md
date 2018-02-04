@@ -5,9 +5,9 @@ The Open RIA Services project continues what was previously known as WCF RIA Ser
 
 ## Getting started with Open Ria Services:
 
-[Porting From WCF RIA Services](Porting-From-WCF-RIA-Services)
-
 [Getting Started](Getting-Started)
+
+[Porting From WCF RIA Services](Porting-From-WCF-RIA-Services)
 
 [Contribution Guidelines](Contribution-Guidelines)
 
@@ -20,8 +20,11 @@ The Open RIA Services project continues what was previously known as WCF RIA Ser
 ## Tooling release notes
 
 [Tooling 1.1 Release Notes](Tooling-1.1-Release-Notes)
+
 [Tooling 1.2 Release Notes](Tooling-1.2-Release-Notes)
+
 [Tooling 1.3 Release Notes](Tooling-1.3-Release-Notes)
+
 [Tooling 2.0 Release Notes](Tooling-2.0-Release-Notes)
 
 
