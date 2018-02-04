@@ -14,13 +14,19 @@ Se link at bottom of https://github.com/dotnet/core/blob/master/release-notes/do
 
 ## Visual Studio 2017 - Partially supported
 
+Note: This list might be incomplete ..
+
 * Visual Studio 2017 with the following options
-  * Windows and Web Development
-  * Windows Web Developer Tools
-  * Visual Studio Extensibility Tools
-  * Microsoft SQL Server Data Tools
+  * .NET desktop development
+  * Visual Studio development
+  * .NET Core cross platform development
+  * Individual components
+     * .NET Portable Library targeting pack
+     * ASP.NET and web development tools
+     * IIS Express
+     * SQL Server Express 2016 Localdb
+     * Entity Framework 6 tools
 * Silverlight 5 SDK (must be manually installed, or via installing VS 2015 on same computer)
-* SQL Server LocalDb (is probably installed by "Microsoft SQL Server Data Tools" option)
 
 # Building the solution
 
