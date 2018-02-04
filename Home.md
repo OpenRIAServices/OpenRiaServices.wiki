@@ -7,6 +7,8 @@ The Open RIA Services project continues what was previously known as WCF RIA Ser
 
 [Porting From WCF RIA Services](Porting-From-WCF-RIA-Services)
 
+[Getting Started](Getting-Started)
+
 [Contribution Guidelines](Contribution-Guidelines)
 
 [Debugging Open Ria Code generation source](Debugging-Open-Ria-Code-generation-source)
