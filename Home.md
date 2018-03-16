@@ -3,17 +3,26 @@
 The Open RIA Services project continues what was previously known as WCF RIA Services.
 
 
-## Getting started with Open Ria Services:
+## Getting started consuming Open Ria Services:
 
-[Getting Started](Getting-Started)
+*Documentation*
+
+The documentation for WCF Ria Services at [Microsoft MSDN](https://msdn.microsoft.com/en-us/library/ee707344(v=vs.91).aspx) is still very relevant. 
+Nnamespaces and nuget package names has changed and several new features have been added, but none removed.
 
 [Porting From WCF RIA Services](Porting-From-WCF-RIA-Services)
+
+[Desktop/WPF Support status](Desktop_WPF-Support-status)
+
+[Code Generation Settings](Code-Generation-Settings)
+
+## Getting started with the Open Ria Services code:
+
+[Getting Started](Getting-Started)
 
 [Contribution Guidelines](Contribution-Guidelines)
 
 [Debugging Open Ria Code generation source](Debugging-Open-Ria-Code-generation-source)
-
-[Desktop/WPF Support status](Desktop_WPF-Support-status)
 
 # Release Notes
 
