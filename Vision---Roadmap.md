@@ -23,7 +23,7 @@ This list contains areas where *community investment* is extra appreciated and c
   - Split OpenRiaServices…Client.Web into .Wcf assembly and &quot;web&quot; (&quot;binary endpoint&quot;
   - Consider &quot;transports&quot; (DomainClientFactory) implementations from &quot;Client.Core&quot; nuget
     - Consider separate nuget for wcf rest transport
-- Improved EntityRef with FK based lookup in O(1) instead of O(n)
+- Improved EntityRef with FK based lookup in O(1) instead of O(n) ( https://github.com/OpenRIAServices/OpenRiaServices/issues/6)
   - An (untested) implementation exists (https://github.com/Daniel-Svensson/OpenRiaServices-1/tree/feature/entity_ref)
     -  needs to consolidare code shared with normal EntityRef to reduce code duplication
     - Add tests for both kinds
