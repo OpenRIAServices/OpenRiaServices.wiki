@@ -10,7 +10,7 @@ This list contains areas where *community investment* is extra appreciated and c
 **If you are interested in developing a feature**, please open an issue if none exist in order to start an discussion so help and additional information/hints can be provided.
 
 
-
+https://github.com/OpenRIAServices/OpenRiaServices/wiki/Vision---Roadmap can be used for feedback and other discussions.
 
 
 ## Client
