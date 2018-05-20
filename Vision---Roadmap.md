@@ -97,7 +97,6 @@ Since VS 2017 support multitargeting no separate folders are required for Silver
       - Server
       - Hosting
   - Tooling (? Maybe separate repro)
-    -
   - Test
     - Client
     - Web
