@@ -53,6 +53,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods
   - Required to update Hosting (WCF) for true async invoke (for better perf)
 - Multitarget net4x and netstandard
+- sdd built in support for enitiyframeworkcore
 - NEW asp.net &quot;MVC&quot;/owin hosting with netsdandard 2.0 support
 
 Look into using asp.net MVC hosting (DomainController project) for DomainService
