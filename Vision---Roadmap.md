@@ -29,7 +29,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
     - Add tests for both kinds
     - Update codegen to use new type
 - Expose more internal types
-  - For relection: MetaType and MetaMember
+  - ~For relection: MetaType and MetaMember~ (Released in 4.5.3)
   - Entity visitors ?
 - Look into client side caching status (OutputCache support)
 - Extensibility
