@@ -44,7 +44,7 @@ Before running tests the example databases must be setup
 1.  Run Setup-TestDatabases.ps1 in root to install databases locally
    * This requires that you have LocalDb installed (se system requirements above)
 2. Compile all Test from within Visual Studio (whole solution or just Test folder)
-3. Before running test the "WebsiteFullTrust" project website must be running
+3. Before executing the all Tests the "WebsiteFullTrust" project website must be running
    * Set it as startup project and choose "Run without debugging"
    * If debugging the tests from withing the "Test Explorer" then the website will most often be started automatically
 4. Run test (for example via "Test Explorer" in visual studio)
