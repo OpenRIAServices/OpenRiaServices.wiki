@@ -7,7 +7,7 @@ The Open RIA Services project continues what was previously known as WCF RIA Ser
 
 *Documentation*
 
-The documentation for WCF Ria Services at [Microsoft MSDN](https://msdn.microsoft.com/en-us/library/ee707344(v=vs.91).aspx) is still very relevant. 
+The documentation for WCF Ria Services at [Microsoft MSDN](https://docs.microsoft.com/en-us/previous-versions/dotnet/wcf-ria/ee707344(v%3dvs.91)) is still very relevant. 
 Nnamespaces and nuget package names has changed and several new features have been added, but none removed.
 
 [Porting From WCF RIA Services](Porting-From-WCF-RIA-Services)
