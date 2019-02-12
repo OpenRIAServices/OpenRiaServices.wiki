@@ -1,18 +1,6 @@
 # System Requirements for developing
 
-## Visual Studio 2015
-
-* Visual Studio 2015 (Update 3 recommended) with the following options
-  * Windows and Web Development
-  * Windows Web Developer Tools
-  * Silverlight Developer Kit
-  * Visual Studio Extensibility Tools
-  * Microsoft SQL Server Data Tools
-* .NET Core Tools Preview 2 for Visual Studio 2015 
-Se link at bottom of https://github.com/dotnet/core/blob/master/release-notes/download-archives/1.0.1-preview2-download.md 
-* SQL Server LocalDb (is probably installed by "Microsoft SQL Server Data Tools" option)
-
-## Visual Studio 2017 - Partially supported
+## Visual Studio 2017 
 
 Note: This list might be incomplete ..
 
@@ -26,12 +14,11 @@ Note: This list might be incomplete ..
      * IIS Express
      * SQL Server Express 2016 Localdb
      * Entity Framework 6 tools
-* Silverlight 5 SDK (must be manually installed, or via installing VS 2015 on same computer)
+* [Silverlight 5 SDK](https://download.microsoft.com/download/3/A/3/3A35179D-5C87-4D0A-91EB-BF5FEDC601A4/sdk/silverlight_sdk.exe) (must be manually installed, or via installing VS 2015 on same computer)
 
 # Building the solution
 
-Recommended approach is to use _Visual Studio 2015_ and open and build _RiaServices.sln_ 
-Part of the projects (most) can be built using V_isual Studio 2017_ but then _RiaServices_VS2017.sln_ must be used.
+Open and build _RiaServices.sln_ 
 
 The public assemblies are listed under the "_Framework_" solution folder.
 Test are found under _Test _folder.
