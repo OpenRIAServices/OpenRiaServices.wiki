@@ -29,15 +29,15 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
     - Add tests for both kinds
     - Update codegen to use new type
 - Expose more internal types
-  - ~For relection: MetaType and MetaMember~ (Released in 4.5.3)
+  - ~For reflection: MetaType and MetaMember~ (Released in 4.5.3)
   - Entity visitors ?
 - Look into client side caching status (OutputCache support)
 - Extensibility
   - Consider allowing access to server headers (or just add hints to documentation)
 - Update supported target frameworks
-  - Add netstandard2.0 target
+  - ~Add netstandard2.0 target~ (done)
   - Look into if netstandard 1.3 should remain
-  - Reconsider Silverlight support (intends to include it in next update
+  - Reconsider Silverlight support (intends to include it in next update)
 - Look into Controls package and se what can be useful for other targets
   - Primary WPF / desktop
 - Look into Silverlight.MVVM package and se what can be useful for other targets
@@ -53,7 +53,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods
   - Required to update Hosting (WCF) for true async invoke (for better perf)
 - Multitarget net4x and netstandard
-- sdd built in support for enitiyframeworkcore
+- add built in support for enitiyframeworkcore
 - NEW asp.net &quot;MVC&quot;/owin hosting with netsdandard 2.0 support
 
 Look into using asp.net MVC hosting (DomainController project) for DomainService
@@ -79,13 +79,12 @@ Look into using asp.net MVC hosting (DomainController project) for DomainService
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
   - Should &quot;transports&quot; have own &quot;namespaces&quot;?
     - Client.Transports.Wcf or Client. Wcf
-- Use VS 2017 for building all projects
-  - The &quot;hard part&quot; of building Silverlight projects is already solved, what remains is to get CI builds working (VSTS build requires adding script for Silverlight SDK installation as part of build)
+- ~Use VS 2017 for building all projects~ (Done)
 - Reorganize folder structure
 
 This should allow flattening the hierarcy as well as make it easier to use shared settings in the form of Directory.props and .targets
 
-Since VS 2017 support multitargeting no separate folders are required for Silverlight/desktop etc. Should we have a &quot;Transports&quot; folder under client with Wcf, Web (binary), BinaryHttpClient
+~Since VS 2017 support multitargeting no separate folders are required for Silverlight/desktop etc~. Should we have a &quot;Transports&quot; folder under client with Wcf, Web (binary), BinaryHttpClient
 
 -
   - Framework/Source
@@ -112,6 +111,6 @@ Since VS 2017 support multitargeting no separate folders are required for Silver
   - Xamarin mobile sample
 - Release updated tooling
   - Add all code generation settings to tooling window
-  - Add official VS2017 support
+  - ~Add official VS2017 support~
   - Update nuget packages referenced by samples / items
-- Setup storage for large files required for testing
+- ~Setup storage for large files required for testing~ (shrunk databases and committed them)
