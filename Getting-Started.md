@@ -27,7 +27,6 @@ Test are found under _Test _folder.
 
 Before running tests the example databases must be setup
 
-0.  You must use *Git LFS*, otherwise databasea backups will not be downloaded to your repository
 1.  Run Setup-TestDatabases.ps1 in root to install databases locally
    * This requires that you have LocalDb installed (se system requirements above)
 2. Compile all Test from within Visual Studio (whole solution or just Test folder)
@@ -36,7 +35,7 @@ Before running tests the example databases must be setup
    * If debugging the tests from withing the "Test Explorer" then the website will most often be started automatically
 4. Run test (for example via "Test Explorer" in visual studio)
   Sometimes some test projects dissapear in visual studio, then use the button in the "Test Explorer" 
-to group the test by for example per class and then swithc back to group by Project and the 
+to group the test by for example per class and then switch back to group by Project again. 
 
 # Current guideline for supported runtimes
 
