@@ -17,6 +17,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 
 - Add more transport (cross platform) options
   - ~~Cross platform WCF Soap~~  (part of 4.6.0)
+  - standard wcf binary endpoint (cross platform, use same implementation as for soap but with other binding settings)
   - Cross platform HttpClient based transport (working prof of concept exist at
    https://github.com/Daniel-Svensson/OpenRiaPlayground/tree/master/HttpClient)
 - Structural chagens
