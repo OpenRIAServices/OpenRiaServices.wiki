@@ -110,7 +110,7 @@ This should allow flattening the hierarcy as well as make it easier to use share
   - Silverlight+WPF with portable library
   - Xamarin mobile sample
 - Release updated tooling
-  - Add all code generation settings to tooling window
+  - ~Add all code generation settings to tooling window~
   - ~Add official VS2017 support~
   - Update nuget packages referenced by samples / items
 - ~Setup storage for large files required for testing~ (shrunk databases and committed them)
