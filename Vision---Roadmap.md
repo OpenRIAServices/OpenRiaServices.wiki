@@ -16,7 +16,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 ## Client
 
 - Add more transport (cross platform) options
-  - Cross platform WCF Soap (working prof of concept exist at https://github.com/Daniel-Svensson/OpenRiaPlayground/tree/master/HttpClient)
+  - ~~Cross platform WCF Soap~~  (part of 4.6.0)
   - Cross platform HttpClient based transport (working prof of concept exist at
    https://github.com/Daniel-Svensson/OpenRiaPlayground/tree/master/HttpClient)
 - Structural chagens
@@ -71,11 +71,11 @@ Look into using asp.net MVC hosting (DomainController project) for DomainService
 
 ## Infrastructure/Other
 
-- Stop with dual release signed/unsigned (only keep signed)
-  - Depreciate .signed. nuget packages and keep all assemblies signed
-  - This will make mainanance, ci and testing a lot easier
+- ~Stop with dual release signed/unsigned (only keep signed)~ (done in 4.6.0)
+  - ~Depreciate .signed. nuget packages and keep all assemblies signed~ (done in 4.6.0)
 - Reconsider nuget package naming
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
+  - Extract authentication into it's own package
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
   - Should &quot;transports&quot; have own &quot;namespaces&quot;?
     - Client.Transports.Wcf or Client. Wcf
