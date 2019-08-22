@@ -37,8 +37,9 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
   - Consider allowing access to server headers (or just add hints to documentation)
 - Update supported target frameworks
   - ~Add netstandard2.0 target~ (done)
-  - Look into if netstandard 1.3 should remain
-  - Reconsider Silverlight support (intends to include it in next update)
+  - ~Look into if netstandard 1.3 should remain~ (removed in master for v5)
+  - Reconsider Silverlight support (done in master, v5)
+  - update from net45 to net46+
 - Look into Controls package and se what can be useful for other targets
   - Primary WPF / desktop
 - Look into Silverlight.MVVM package and se what can be useful for other targets
@@ -51,9 +52,9 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 ## Server
 
 - Consider shipping SOAP endpoint by default
-- Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods
+- Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods (#159, v5)
   - Required to update Hosting (WCF) for true async invoke (for better perf)
-- Multitarget net4x and netstandard
+- Multitarget net4x and netstandard (#151, v5)
 - add built in support for enitiyframeworkcore
 - NEW asp.net &quot;MVC&quot;/owin hosting with netsdandard 2.0 support
 
@@ -76,7 +77,7 @@ Look into using asp.net MVC hosting (DomainController project) for DomainService
   - ~Depreciate .signed. nuget packages and keep all assemblies signed~ (done in 4.6.0)
 - Reconsider nuget package naming
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
-  - Extract authentication into it's own package
+  - Extract authentication into it's own package (first part done in #173)
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
   - Should &quot;transports&quot; have own &quot;namespaces&quot;?
     - Client.Transports.Wcf or Client. Wcf
@@ -105,11 +106,7 @@ This should allow flattening the hierarcy as well as make it easier to use share
   - Look into possibility of getting documentation from MSDN and updating it
   - Add more documentation for new features
   - Add Getting started project
-- Add samples repository
-  - Silverlight sample
-  - WPF sample
-  - Silverlight+WPF with portable library
-  - Xamarin mobile sample
+- Add samples repository (done)
 - Release updated tooling
   - ~Add all code generation settings to tooling window~
   - ~Add official VS2017 support~
