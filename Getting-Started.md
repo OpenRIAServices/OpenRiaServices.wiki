@@ -1,20 +1,19 @@
 # System Requirements for developing
 
-## Visual Studio 2017 
+## Visual Studio 2019 
+ 
+Note: There is a ".vsconfig" checked in that will help with what options to install.
+Open The solution in VS 2019 and it will prompt you if anything is missing
 
-Note: This list might be incomplete ..
-
-* Visual Studio 2017 with the following options
+* Visual Studio 2019 with the following options
   * .NET desktop development
   * Visual Studio development
   * .NET Core cross platform development
   * Individual components
-     * .NET Portable Library targeting pack
      * ASP.NET and web development tools
      * IIS Express
      * SQL Server Express 2016 Localdb
      * Entity Framework 6 tools
-* [Silverlight 5 SDK](https://download.microsoft.com/download/3/A/3/3A35179D-5C87-4D0A-91EB-BF5FEDC601A4/sdk/silverlight_sdk.exe) (must be manually installed, or via installing VS 2015 on same computer)
 
 # Building the solution
 
