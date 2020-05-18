@@ -38,8 +38,8 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - Update supported target frameworks
   - ~Add netstandard2.0 target~ (done)
   - ~Look into if netstandard 1.3 should remain~ (removed in master for v5)
-  - Reconsider Silverlight support (done in master, v5)
-  - update from net45 to net46+
+  - ~Drop Silverlight support~ (done in master, v5)
+  - update from net45 to net461+
 - Look into Controls package and se what can be useful for other targets
   - Primary WPF / desktop
 - Look into Silverlight.MVVM package and se what can be useful for other targets
@@ -52,9 +52,8 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 ## Server
 
 - Consider shipping SOAP endpoint by default
-- Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods (#159, v5)
-  - Required to update Hosting (WCF) for true async invoke (for better perf)
-- Multitarget net4x and netstandard (#151, v5)
+- ~Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods~ (#159, v5)
+- ~Multitarget net4x and netstandard~ (#151, v5)
 - add built in support for enitiyframeworkcore
 - NEW asp.net &quot;MVC&quot;/owin hosting with netsdandard 2.0 support
 
