@@ -42,6 +42,16 @@ Useful if your server project references the *OpenRiaServices.T4* nuget package 
 
 **Default**: *Not Set* (no custom code generation)
 
+
+### OpenRiaSharedFilesMode 
+
+Introduced in 5.0 https://github.com/OpenRIAServices/OpenRiaServices/pull/229
+
+Can be set to `Link` new behavior or `Copy`.
+*Copy* is the old approach used prior to version 5.0 and means that any shared file (file name ".shared.xx" in server project) is copied to the *Generated_Code* folder, marked as read-only and then referenced instead of compiling directly against the server copy.
+
+**Default**: *Link*
+
 ## MsBuild Items
 
 ### OpenRiaClientCodeGenClientAssemblySearchPath
