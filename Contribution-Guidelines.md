@@ -34,6 +34,8 @@ What to contribute with:
 Try to follow the existing coding style.
 Make sure that you can compile the project with your changes using release build without any new compilation warning.
 
+We generally try to follow [Microsoft .NET Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/)
+
 ### Comments
 
 All new public, protected and internal methods should be documented, using standard "{{///}}" comments.
