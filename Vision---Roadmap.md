@@ -16,10 +16,10 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 ## Client
 
 - Add more transport (cross platform) options
-  - ~~Cross platform WCF Soap~~  (part of 4.6.0)
   - standard wcf binary endpoint (cross platform, use same implementation as for soap but with other binding settings)
   - Cross platform HttpClient based transport (working prof of concept exist at
    https://github.com/Daniel-Svensson/OpenRiaPlayground/tree/master/HttpClient)
+  - Other transport based on messagepack or grpc
 - Structural chagens
   - Split OpenRiaServices…Client.Web into .Wcf assembly and &quot;web&quot; (&quot;binary endpoint&quot;
   - Consider &quot;transports&quot; (DomainClientFactory) implementations from &quot;Client.Core&quot; nuget
@@ -29,17 +29,10 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
     -  needs to consolidare code shared with normal EntityRef to reduce code duplication
     - Add tests for both kinds
     - Update codegen to use new type
-- Expose more internal types
-  - ~For reflection: MetaType and MetaMember~ (Released in 4.5.3)
-  - Entity visitors ?
 - Look into client side caching status (OutputCache support)
 - Extensibility
   - Consider allowing access to server headers (or just add hints to documentation)
 - Update supported target frameworks
-  - ~Add netstandard2.0 target~ (done)
-  - ~Look into if netstandard 1.3 should remain~ (removed in master for v5)
-  - ~Drop Silverlight support~ (done in master, v5)
-  - update from net45 to net461+
 - Look into Controls package and se what can be useful for other targets
   - Primary WPF / desktop
 - Look into Silverlight.MVVM package and se what can be useful for other targets
@@ -47,21 +40,18 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - Look into moving ComboBox project into controls project
 - Investigations (long term)
   - Look into using EF.core  for change tracking etc instead of current approach which mimics the &quot;ObjectContext&quot; approach popular in EF 4 and EF 5.
-  - Look into using odata library or any other standard for query serialization/deserialization
+  - Look into using odata/graphql library or any other standard for query serialization/deserialization
 
 ## Server
 
+- net5+ support
+  - codegen update, should also allow portable pdb support and allow sdk based projects to be used on server side
+  - hosting support
 - Consider shipping SOAP endpoint by default
-- ~Replace synchronous  Invoke, Query, Submit with Task based &quot;async&quot; methods~ (#159, v5)
-- ~Multitarget net4x and netstandard~ (#151, v5)
 - add built in support for enitiyframeworkcore
-- NEW asp.net &quot;MVC&quot;/owin hosting with netsdandard 2.0 support
 
 Look into using asp.net MVC hosting (DomainController project) for DomainService
 
--
-  - Anything wcf specific should be removed from server project
-  - Release the &quot;DomainController project as a new Hosting option
 - asp.net Core hosting (long term goal)
   - add asp.net core hosting of services
 - Add benchmarks for server operations to Benchmarks repository
@@ -72,19 +62,13 @@ Look into using asp.net MVC hosting (DomainController project) for DomainService
 
 ## Infrastructure/Other
 
-- ~Stop with dual release signed/unsigned (only keep signed)~ (done in 4.6.0)
-  - ~Depreciate .signed. nuget packages and keep all assemblies signed~ (done in 4.6.0)
 - Reconsider nuget package naming
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
-  - Extract authentication into it's own package (first part done in #173)
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
   - Should &quot;transports&quot; have own &quot;namespaces&quot;?
     - Client.Transports.Wcf or Client. Wcf
-- ~Use VS 2017 for building all projects~ (Done)
 - Reorganize folder structure
-
 This should allow flattening the hierarcy as well as make it easier to use shared settings in the form of Directory.props and .targets
-
 ~Since VS 2017 support multitargeting no separate folders are required for Silverlight/desktop etc~. Should we have a &quot;Transports&quot; folder under client with Wcf, Web (binary), BinaryHttpClient
 
 -
@@ -105,9 +89,5 @@ This should allow flattening the hierarcy as well as make it easier to use share
   - Look into possibility of getting documentation from MSDN and updating it
   - Add more documentation for new features
   - Add Getting started project
-- Add samples repository (done)
 - Release updated tooling
-  - ~Add all code generation settings to tooling window~
-  - ~Add official VS2017 support~
   - Update nuget packages referenced by samples / items
-- ~Setup storage for large files required for testing~ (shrunk databases and committed them)
