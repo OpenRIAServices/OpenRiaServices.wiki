@@ -32,7 +32,6 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - Look into client side caching status (OutputCache support)
 - Extensibility
   - Consider allowing access to server headers (or just add hints to documentation)
-- Update supported target frameworks
 - Look into Controls package and se what can be useful for other targets
   - Primary WPF / desktop
 - Look into Silverlight.MVVM package and se what can be useful for other targets
