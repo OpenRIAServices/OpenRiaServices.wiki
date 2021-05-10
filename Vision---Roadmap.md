@@ -14,8 +14,12 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 
 *High impact*
 * Update Documentation
-   * Getting started
-   * Update "/docs" to reflect changes since WCF RIA Services codebase (async, Task etc)
+   * Make sure we have a good barre bones "Getting started" section with details to add Open Ria Services to a solution manually.
+(Add nuget x on server, add domain service, add nuget y on client, setup link, setup DomainClientFactory and call service)
+   * Update "/docs" to reflect changes since WCF RIA Services codebase 
+      * async/Task methods
+      * new namespaces
+      * new supported frameworks (remvoe silverlight) and updte mentioned "dependencies"  (we should not have old VisualStudio versions EF4 or similar)
 * Add Samples
 * Built in support for Dependency Injection
 * EF core support (3.1 might be a good start since it support .Net Framework)
