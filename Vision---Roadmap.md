@@ -12,9 +12,30 @@ This list contains areas where *community investment* is extra appreciated and c
 
 https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for feedback and other discussions.
 
+*High impact*
+* Update Documentation
+   * Getting started
+   * Update "/docs" to reflect changes since WCF RIA Services codebase (async, Task etc)
+* Add Samples
+* Built in support for Dependency Injection
+* EF core support (3.1 might be a good start since it support .Net Framework)
+* Net core support
+  * Make sure codegen works if server side is netstandard/netcode (with portable pdb support)
+  * Hosting on top op "asp net core" (endpoints) or corewcf  
 
 ## Client
 
+- Look into Controls package and se what can be useful for other targets
+  - Primary WPF / desktop
+- Look into Silverlight.MVVM package and se what can be useful for other targets
+  - Primary WPF / desktop
+- Look into moving ComboBox project into controls project
+- Improved EntityRef with FK based lookup in O(1) instead of O(n) ( https://github.com/OpenRIAServices/OpenRiaServices/issues/6)
+  - An (untested) implementation exists (https://github.com/Daniel-Svensson/OpenRiaServices-1/tree/feature/entity_ref)
+    -  needs to consolidare code shared with normal EntityRef to reduce code duplication
+    - Add tests for both kinds
+    - Update codegen to use new type
+- Look into client side caching status (OutputCache support)
 - Add more transport (cross platform) options
   - standard wcf binary endpoint (cross platform, use same implementation as for soap but with other binding settings)
   - Cross platform HttpClient based transport (working prof of concept exist at
@@ -24,19 +45,8 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
   - Split OpenRiaServices…Client.Web into .Wcf assembly and &quot;web&quot; (&quot;binary endpoint&quot;
   - Consider &quot;transports&quot; (DomainClientFactory) implementations from &quot;Client.Core&quot; nuget
     - Consider separate nuget for wcf rest transport
-- Improved EntityRef with FK based lookup in O(1) instead of O(n) ( https://github.com/OpenRIAServices/OpenRiaServices/issues/6)
-  - An (untested) implementation exists (https://github.com/Daniel-Svensson/OpenRiaServices-1/tree/feature/entity_ref)
-    -  needs to consolidare code shared with normal EntityRef to reduce code duplication
-    - Add tests for both kinds
-    - Update codegen to use new type
-- Look into client side caching status (OutputCache support)
 - Extensibility
   - Consider allowing access to server headers (or just add hints to documentation)
-- Look into Controls package and se what can be useful for other targets
-  - Primary WPF / desktop
-- Look into Silverlight.MVVM package and se what can be useful for other targets
-  - Primary WPF / desktop
-- Look into moving ComboBox project into controls project
 - Investigations (long term)
   - Look into using EF.core  for change tracking etc instead of current approach which mimics the &quot;ObjectContext&quot; approach popular in EF 4 and EF 5.
   - Look into using odata/graphql library or any other standard for query serialization/deserialization
@@ -46,13 +56,10 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 - net5+ support
   - codegen update, should also allow portable pdb support and allow sdk based projects to be used on server side
   - hosting support
-- Consider shipping SOAP endpoint by default
 - add built in support for enitiyframeworkcore
-
-Look into using asp.net MVC hosting (DomainController project) for DomainService
-
 - asp.net Core hosting (long term goal)
   - add asp.net core hosting of services
+- Consider shipping SOAP endpoint by default
 - Add benchmarks for server operations to Benchmarks repository
 - Look into simplifying configuration via code
   - Is [https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options) a
