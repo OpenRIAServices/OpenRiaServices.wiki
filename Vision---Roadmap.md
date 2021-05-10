@@ -20,12 +20,13 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
       * async/Task methods
       * new namespaces
       * new supported frameworks (remvoe silverlight) and updte mentioned "dependencies"  (we should not have old VisualStudio versions EF4 or similar)
+   * Add new/missing content - for example from wiki or link to good blog services  
 * Add Samples
 * Built in support for Dependency Injection
 * EF core support (3.1 might be a good start since it support .Net Framework)
 * Net core support
   * Make sure codegen works if server side is netstandard/netcode (with portable pdb support)
-  * Hosting on top op "asp net core" (endpoints) or corewcf  
+  * Hosting on top op "asp net core" (endpoints) or corewcf
 
 ## Client
 
@@ -72,6 +73,7 @@ https://github.com/OpenRIAServices/OpenRiaServices/issues/127 can be used for fe
 
 ## Infrastructure/Other
 
+- Look at generating API documentation to use in documentation
 - Reconsider nuget package naming
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
