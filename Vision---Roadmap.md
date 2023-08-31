@@ -13,6 +13,10 @@ This list contains areas where *community investment* is extra appreciated and c
 https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used for feedback and other discussions.
 
 *High impact*
+
+- Improve Asp.net Core hosting 
+  * See project readme for details
+
 * Update Documentation
    * Make sure we have a good bare bones "Getting started" section with details to add Open Ria Services to a solution manually.
 (Add nuget x on server, add domain service, add nuget y on client, setup link, setup DomainClientFactory and call service)
