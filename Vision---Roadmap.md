@@ -52,8 +52,13 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
       The WCF based OpenRiaServices.Client.Web should be it's own nuget and named "OpenRiaServices.Client.DomainClients.Wcf" or similar
 - Extensibility
 - Investigations (long term)
+  * Trimming (and in the extension AOT) support
+    - Is it enough to annotate "T" of EntitySet<T> on the Client with dynamic access to properties (and methods for entity actions) =
+    - Server probably needs annotation of AddDomainService (in setup) as well as maybe a generator or similar to emit "dynamic access" attributes on all entity (and complex) types exposed by th domainservice
+
   - Look into using EF.core  for change tracking etc instead of current approach which mimics the &quot;ObjectContext&quot; approach popular in EF 4 and EF 5.
   - Look into using odata/graphql library or any other standard for query serialization/deserialization
+
 
 ## Server
 
@@ -63,9 +68,11 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
 
 ## Infrastructure/Other
 
+- Remove old "#if SILVERLIGHT" (search for silverlight in code base)
 - Look at generating API documentation to use in documentation
 - Reconsider nuget package naming
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
+    * consider "renaming" current "OpenRiaServices.Client" nuget to "OpenRiaServices.Client.All" so OpenRiaServices.Client can be used for other things
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
   - Should &quot;transports&quot; have own &quot;namespaces&quot;?
     - OpenRiaServices.Client.DomainClients such as for Http client
@@ -77,6 +84,8 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
   - Look into possibility of getting documentation from MSDN and updating it
   - Add more documentation for new features
   - Add Getting started project
+
+- should we unlist old packages from nuget ("Signed" nuget versions)
 
 - Reorganize folder structure
 This should allow flattening the hierarcy as well as make it easier to use shared settings in the form of Directory.props and .targets
