@@ -3,24 +3,17 @@
 
 ## General feedback or discussions
 
-Open up an issue with prefix "[Discussion]" in title
+Create a new discussion at [GitHub](https://github.com/OpenRIAServices/OpenRiaServices/discussions)
 
 ## I've found a bug or have a feature request
 
-Feel free to post an issue here on github. 
-
-## Reporting an issue.
-
+Feel free to post an issue [here on GitHub](https://github.com/OpenRIAServices/OpenRiaServices/). 
 Please have a look at the good bug filing template for asp.net  found at [https://github.com/aspnet/Home/wiki/Functional-bug-template](https://github.com/aspnet/Home/wiki/Functional-bug-template)
-
 
 ## First steps in contributing code or other content
 
-If you are interested in contributed to the project you will most likely need to sign a CLA  (Contrbutor License Agreement). In order to to so you contact contributions@outercurve,org and let them know you want to sign the CLA agreement for Open RIA Services. They will send you details and ask which version of the CLA you need to sign (if you will do the contribution at work or indiviually).
-
-**Note:** outercurve seems to no longer be availible a new solution for CLA is beeing investigated.
-
 Download the code, compile and have a look around.
+There are several [sample projects in Samples repository](https://github.com/OpenRIAServices/Samples) to play around with
 
 What to contribute with:
 
@@ -48,24 +41,22 @@ Make sure that you can compile the project with your changes using release build
 * You can use "Fix # BUG TITLE" if bug title is describing and the contribution is a "small" one-commit pull request
 * If the commits 
 
-
 Example of a commit message for a fix which only containst a single commit:
-{{
+```
 Fix #X THE BUG DESCRIPTION /summary of changes
  Commit detail 1
  Commit detail 2
  Commit detail 3
-}}
+```
 
 For multi part commits, it is a good idea to embed the issue number in the commit message, but it is not mandatory at the moment.
-{{
+```
 [Issue #232](Issue-#232) Short summary of changes
  Commit detail 1
  Commit detail 2
  Commit detail 3
-}}
+```
 
 ### Tests
 
 Please take your time and add test for any new functionality added.
-The current test.
