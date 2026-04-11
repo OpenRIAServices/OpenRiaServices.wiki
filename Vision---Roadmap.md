@@ -17,6 +17,13 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
 - Improve Asp.net Core hosting 
   * See project readme for details
 
+* Add more privimitive data type (Index, Range, int128 etc)
+  * See DateOnly/TimeOnly PR as a guide, but it might be a good idea to introduce the concept of "PrimitiveType(Description|Descriptor|Provider)" class, 
+   which provides information about which methods are allowed to call, how to parse, and how to format to make it easier to add new types.
+  * Note: Index, Range seems most useful in client side queries (Take) so may not need full support for properties and all
+
+* DROP WCF & .NET Framework
+
 * Update Documentation
    * Make sure we have a good bare bones "Getting started" section with details to add Open Ria Services to a solution manually.
 (Add nuget x on server, add domain service, add nuget y on client, setup link, setup DomainClientFactory and call service)
@@ -26,18 +33,12 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
       * new namespaces
       * new supported frameworks (remove silverlight) and update mentioned "dependencies"  (we should not have old VisualStudio versions EF4 or similar)
    * Add new/missing content - for example from wiki or link to good blog services  
+
 * Add Samples
   * There are a few samples including https://github.com/OpenRIAServices/Samples/tree/main/WpfCore_AspNetCore (Add section with link in README) 
 
 ## Client
 
-- Look into Controls package and se what can be useful for other targets
-  - Primary WPF / desktop
-- Look into Silverlight.MVVM package and se what can be useful for other targets
-  - Primary WPF / desktop 
-  - *Partially done*: (EntityQuery has been moved to Client projekt)
-- Look into moving ComboBox project into controls project
-  - Se links from https://github.com/OpenRIAServices/wcfriaservicescontrib or wayback machine
 - Improved EntityRef with FK based lookup in O(1) instead of O(n) ( https://github.com/OpenRIAServices/OpenRiaServices/issues/6)
   - An (untested) implementation exists (https://github.com/Daniel-Svensson/OpenRiaServices-1/tree/feature/entity_ref)
     - needs to consolidare code shared with normal EntityRef to reduce code duplication
@@ -50,12 +51,17 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
 - Structural changes
     - Consider separate nuget for wcf rest transport
       The WCF based OpenRiaServices.Client.Web should be it's own nuget and named "OpenRiaServices.Client.DomainClients.Wcf" or similar
-- Extensibility
 - Investigations (long term)
-  * Trimming (and in the extension AOT) support
+  * Trimming (and in the extension AOT) support (partial support is done)
     - Is it enough to annotate "T" of EntitySet<T> on the Client with dynamic access to properties (and methods for entity actions) =
     - Server probably needs annotation of AddDomainService (in setup) as well as maybe a generator or similar to emit "dynamic access" attributes on all entity (and complex) types exposed by th domainservice
-
+- Look into Controls package and se what can be useful for other targets
+  - Primary WPF / desktop
+- Look into Silverlight.MVVM package and se what can be useful for other targets
+  - Primary WPF / desktop 
+  - *Partially done*: (EntityQuery has been moved to Client projekt)
+- Look into moving ComboBox and se what can be useful for other targets
+  - Se links from https://github.com/OpenRIAServices/wcfriaservicescontrib or wayback machine
   - Look into using EF.core  for change tracking etc instead of current approach which mimics the &quot;ObjectContext&quot; approach popular in EF 4 and EF 5.
   - Look into using odata/graphql library or any other standard for query serialization/deserialization
 
@@ -74,8 +80,6 @@ https://github.com/OpenRIAServices/OpenRiaServices/discussions/277 can be used f
   - Client packades should use &quot;OpenRiaServices.Client.\*&quot;
     * consider "renaming" current "OpenRiaServices.Client" nuget to "OpenRiaServices.Client.All" so OpenRiaServices.Client can be used for other things
   - Server packades should use &quot;OpenRiaServices.Server.\*&quot;
-  - Should &quot;transports&quot; have own &quot;namespaces&quot;?
-    - OpenRiaServices.Client.DomainClients such as for Http client
 
 - Release updated tooling (Visual Studio Extension for VS2022)
   - Update nuget packages referenced by samples / items
