@@ -20,7 +20,6 @@ What to contribute with:
 * If you are starting you can look for issues marked as Up For Grabs or which looks simple.
 * If you find an issue which you want to provide a fix for then please do add a comment that you want to or will investigate it. 
 * The documentation is currently very sparse and lacking, please feel free to contribute.  You can always post issues with proposed documentation.
-* Not all tests currently run and some are non-trivial to get going, so any help in getting more tests passing or improving the getting started experience are welcome.
 
 ### Code style
 
